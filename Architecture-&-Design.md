@@ -1,3 +1,10 @@
+# UI/UX
+  - [Color Palette](Color-Palette)
+  - [Typography](Typography)
+  - [Layout](Layout)
+  - [Wireframes](Wireframes)
+  - [Assets](Design-Assets)
+
 # Technical Architecture
 
 ## High-Level Architecture
