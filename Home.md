@@ -10,7 +10,6 @@ _A short summary of what your project does and its main goals._
 
 - [Getting Started](Getting-Started)
 - [Requirements](Requirements)
-- [Design](Design)
 - [Architecture & Design](Architecture-&-Design)
 - [Development Guide](Development-Guide)
 - [How-To Guides](How-To-Guides)
