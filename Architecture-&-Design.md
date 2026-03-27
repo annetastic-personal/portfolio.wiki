@@ -1,4 +1,4 @@
-# Architecture & Design
+# Technical Architecture
 
 ## High-Level Architecture
 
