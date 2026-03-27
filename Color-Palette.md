@@ -2,13 +2,13 @@
 
 Our app uses the following color palette for a cohesive and accessible visual identity.
 
-| Name     | Usage        | Hex     | Sample                                         |
-|----------|--------------|---------|------------------------------------------------|
-| Primary  | Main CTAs    | #0057FF | ![#0057FF](https://via.placeholder.com/18/0057FF/000000?text=+) |
-| Accent   | Icons        | #FFB300 | ![#FFB300](https://via.placeholder.com/18/FFB300/000000?text=+) |
-| Error    | Error Alert  | #E53E3E | ![#E53E3E](https://via.placeholder.com/18/E53E3E/000000?text=+) |
-| BG       | Background   | #F5F8FA | ![#F5F8FA](https://via.placeholder.com/18/F5F8FA/000000?text=+) |
-| Text     | Main Text    | #22223B | ![#22223B](https://via.placeholder.com/18/22223B/000000?text=+) |
+| Name     | Usage        | Hex     | Color | Sample |
+|----------|--------------|---------|-------|-----------------------------------------|
+| Backgrounds  | Main backgrounds except "body" (which is white) | #2d033b | Deep Purple | pending |
+| Primary   | Primary call-to-action buttons, link hover states, accents | #14b8a6  | Teal | pending |
+| Secondary    | Secondary buttons, highlights, primary button hover  | #2563eb | Blue | pending |
+| Secondary Backgrounds | Badges, testimonial backgrounds  | #166534 | Deep Green| pending |
+| Use Sparingly     | links, section titles, highlights    | #ff1fae | Brighter Magenta | pending | |
 
 _Add more as needed to match your palette._
 
