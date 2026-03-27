@@ -2,13 +2,13 @@
 
 Our app uses the following color palette for a cohesive and accessible visual identity.
 
-| Name        | Usage/Role        | Hex     | Sample           |
-|-------------|-------------------|---------|------------------|
-| Primary     | Main actions      | #0057FF | ![#0057FF](https://via.placeholder.com/18/0057FF/000000?text=+) |
-| Secondary   | Highlights        | #FFD600 | ![#FFD600](https://via.placeholder.com/18/FFD600/000000?text=+) |
-| Error       | Error/alerts      | #E53935 | ![#E53935](https://via.placeholder.com/18/E53935/000000?text=+) |
-| Background  | Page backgrounds  | #F9F9F9 | ![#F9F9F9](https://via.placeholder.com/18/F9F9F9/000000?text=+) |
-| Text        | Default text      | #222222 | ![#222222](https://via.placeholder.com/18/222222/000000?text=+) |
+| Name     | Usage        | Hex     | Sample                                         |
+|----------|--------------|---------|------------------------------------------------|
+| Primary  | Main CTAs    | #0057FF | ![#0057FF](https://via.placeholder.com/18/0057FF/000000?text=+) |
+| Accent   | Icons        | #FFB300 | ![#FFB300](https://via.placeholder.com/18/FFB300/000000?text=+) |
+| Error    | Error Alert  | #E53E3E | ![#E53E3E](https://via.placeholder.com/18/E53E3E/000000?text=+) |
+| BG       | Background   | #F5F8FA | ![#F5F8FA](https://via.placeholder.com/18/F5F8FA/000000?text=+) |
+| Text     | Main Text    | #22223B | ![#22223B](https://via.placeholder.com/18/22223B/000000?text=+) |
 
 _Add more as needed to match your palette._
 
