@@ -1,4 +1,4 @@
-# UI/UX
+# UI/UX Design
   - [Color Palette](Color-Palette)
   - [Typography](Typography)
   - [Layout](Layout)
