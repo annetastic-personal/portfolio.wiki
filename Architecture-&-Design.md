@@ -6,6 +6,7 @@
   - [Assets](Design-Assets)
 
 # Technical Architecture
+Undetermined
 
 ## High-Level Architecture
 
