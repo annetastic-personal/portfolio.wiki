@@ -6,13 +6,13 @@ Deliver a public, employment-focused portfolio by September 10, 2026, for inclus
 
 ## Implementation Order
 
-1. Confirm the existing React and Vite application runs and builds.
+1. DONE: Confirm the existing React and Vite application runs and builds.
 2. Establish a fun, friendly, accessible, and clear light-theme presentation with a direct recruiter-facing resume structure.
-3. Define project content in a consistent data structure within the application source.
+3. DONE: Define project content in a consistent data structure within the application source.
 4. Build the shared site layout, navigation, About section, skills section, contact information, and resume link.
 5. Build reusable project cards for the main page with a labeled project-details action.
 6. Configure client-side routes for project-details pages under `/projects/{project-slug}` and support direct navigation to each route.
-7. Add project images and accessible image galleries where useful. Implement visitor-controlled image changes only; do not enable automatic rotation.
+7. Add a lead image to each project card. Add visitor-controlled, keyboard-accessible image galleries to details pages only when additional screenshots materially improve the project story; do not enable automatic rotation.
 8. Add live-application and source-repository links where available.
 9. Handle unavailable live applications with a friendly message while keeping project information accessible.
 10. Add the initial projects and verify that each has complete, readable content.
@@ -24,8 +24,7 @@ Deliver a public, employment-focused portfolio by September 10, 2026, for inclus
 - Include at least 2 projects.
 - Target 3 projects if the third is presentation-ready by the deadline.
 - Feature TTGCollector most prominently.
-- Include project-details pages when time allows.
-- Use standalone cards as the fallback if project-details pages cannot be completed.
+- Include dedicated project-details pages for TTGCollector and Pest Degree Day Calculator.
 - Prioritize speed, clarity, accessibility, and reliable navigation.
 - Keep interactions lightweight and purposeful; avoid visual or interactive complexity that does not improve evaluation.
 
@@ -44,9 +43,10 @@ Deliver a public, employment-focused portfolio by September 10, 2026, for inclus
 - Keep deployment credentials outside the repository and documentation.
 - Use the existing React and Vite setup.
 - Use Tailwind CSS or the existing comparable styling approach.
-- Keep project data structured so future content automation is possible without making automation part of the MVP.
+- Keep `src/data/projects.js` as the source of truth for project metadata, Vite-imported screenshots, meaningful alternative text, external links, and current project-status notes. Derive project-details routes from each project's `slug`.
 - Keep guest credentials, if ever needed, on project-details pages only and never in project cards or source-controlled content notes.
 - Keep live-application and source-repository links independent from the project-details action.
+- Present the Pest Degree Day Calculator as a project case study. Do not provide a live-application link until its forecasting deployment is repaired; show screenshots of currently accessible functionality and display a factual maintenance status note.
 
 ## Validation Checklist
 

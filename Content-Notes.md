@@ -70,3 +70,27 @@ This work sample was created for a technical assessment. Names, organizations, i
 - Use fictional or anonymized names and funding values before publication.
 - Do not publish the original source data when permission is uncertain.
 - Describe the project as a technical assessment work sample, not as an unsuccessful job application.
+
+
+
+
+I read docs/RESUME-FullStackFocus.md. You have a much stronger and more coherent professional story than “I have been out of work for two years” suggests:
+
+Five years building research and operational applications at the Prairie Research Institute.
+Earlier full-stack client development at Pixo Tech.
+Long-running delivery, data, and cross-functional leadership experience at Volition.
+Recent full-stack certification and active portfolio work.
+A consistent theme of turning complicated data, systems, and workflows into tools that reduce strain for real people.
+For the public portfolio, I would not center the caregiving period or disclose autistic burnout. Those are real parts of your life, but they do not need to be the frame through which a hiring manager first meets your work.
+
+Use this as your current professional context:
+
+A version that avoids mentioning the gap entirely, and is probably my preference for the portfolio:
+
+I am a full-stack web and application developer who builds practical tools for research, operations, and decision-making. My work combines experience with data systems, user-facing applications, and cross-functional collaboration to make complex information clearer and more useful.
+
+Then let the About section carry your professional character:
+
+I have built web applications and data tools for university research teams, public-sector and education clients, and software-development organizations. I enjoy learning the details behind a problem, listening closely to the people affected by it, and turning that understanding into software that is clear, useful, and easier to work with. From forecasting pest activity for Illinois agriculture to streamlining requests and inventory processes, I care about building systems that reduce friction and support the people who rely on them.
+
+This uses the actual throughline in your resume: curiosity about complex systems, compassion for people under pressure, and joy in making work more manageable. It also satisfies the portfolio requirements without turning the site into a chronology or a gap explanation.
