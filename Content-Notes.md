@@ -94,3 +94,5 @@ Then let the About section carry your professional character:
 I have built web applications and data tools for university research teams, public-sector and education clients, and software-development organizations. I enjoy learning the details behind a problem, listening closely to the people affected by it, and turning that understanding into software that is clear, useful, and easier to work with. From forecasting pest activity for Illinois agriculture to streamlining requests and inventory processes, I care about building systems that reduce friction and support the people who rely on them.
 
 This uses the actual throughline in your resume: curiosity about complex systems, compassion for people under pressure, and joy in making work more manageable. It also satisfies the portfolio requirements without turning the site into a chronology or a gap explanation.
+
+Set up GitHub Actions workflows and self-hosted runners to automate testing and deployment of the portfolio site and TTGCollector to a private server.
